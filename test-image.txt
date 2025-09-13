@@ -1,0 +1,3 @@
+This is a test file for upload debugging.
+It simulates an image file upload to test the functionality.
+File created for OralVerse upload testing.

@@ -1,0 +1,148 @@
+{
+  "users": [
+    {
+      "_id": "507f1f77bcf86cd799439011",
+      "name": "Demo Patient",
+      "email": "patient@demo.com",
+      "password": "$2a$10$BxG3kgF0b8YMrMZpysjXM.IuVDmXMFaPjqooC/IfCGAJtT/j5sRNe",
+      "role": "patient",
+      "phone": "+1234567890",
+      "isActive": true,
+      "createdAt": "2025-09-11T08:06:31.419Z"
+    },
+    {
+      "_id": "507f1f77bcf86cd799439012",
+      "name": "Demo Admin",
+      "email": "admin@demo.com",
+      "password": "$2a$10$BxG3kgF0b8YMrMZpysjXM.IuVDmXMFaPjqooC/IfCGAJtT/j5sRNe",
+      "role": "admin",
+      "phone": "+1234567891",
+      "isActive": true,
+      "createdAt": "2025-09-11T08:06:31.420Z"
+    }
+  ],
+  "submissions": [
+    {
+      "_id": "1757694762023",
+      "id": "1757694762019",
+      "patient": "507f1f77bcf86cd799439011",
+      "patientName": "Demo Patient",
+      "patientId": {
+        "_id": "507f1f77bcf86cd799439011",
+        "name": "Demo Patient",
+        "email": "patient@demo.com"
+      },
+      "email": "patient@demo.com",
+      "patientInfo": {
+        "name": "Demo Patient",
+        "age": 28,
+        "gender": "male"
+      },
+      "symptoms": "Tooth pain and sensitivity, gum swelling",
+      "pastHistory": "Previous dental cleaning 6 months ago, no major dental work",
+      "images": [
+        "teeth-1757694414269-818808537.jpg",
+        "teeth-1757694761959-449321979.jpg"
+      ],
+      "imageCount": 2,
+      "status": "pending",
+      "submissionDate": "2025-01-15T10:30:00.000Z",
+      "createdAt": "2025-01-15T10:30:00.000Z",
+      "updatedAt": "2025-01-15T10:30:00.000Z",
+      "annotations": []
+    },
+    {
+      "_id": "1757694762024",
+      "id": "1757694762020",
+      "patient": "507f1f77bcf86cd799439011",
+      "patientName": "Demo Patient",
+      "patientId": {
+        "_id": "507f1f77bcf86cd799439011",
+        "name": "Demo Patient",
+        "email": "patient@demo.com"
+      },
+      "email": "patient@demo.com",
+      "patientInfo": {
+        "name": "Demo Patient",
+        "age": 28,
+        "gender": "male"
+      },
+      "symptoms": "Routine checkup, no specific complaints",
+      "pastHistory": "Regular dental visits, good oral hygiene",
+      "images": [
+        "teeth-1757694414269-818808537.jpg"
+      ],
+      "imageCount": 1,
+      "status": "under_review",
+      "submissionDate": "2025-01-14T14:20:00.000Z",
+      "createdAt": "2025-01-14T14:20:00.000Z",
+      "updatedAt": "2025-01-15T09:15:00.000Z",
+      "annotations": [
+        {
+          "id": "ann_001",
+          "type": "circle",
+          "x": 150,
+          "y": 200,
+          "radius": 25,
+          "color": "#ff0000",
+          "note": "Possible cavity on upper molar",
+          "createdAt": "2025-01-15T09:15:00.000Z"
+        }
+      ]
+    },
+    {
+      "_id": "1757700250618",
+      "id": "1757700250600",
+      "patient": "507f1f77bcf86cd799439011",
+      "patientName": "Demo Patient",
+      "patientId": "507f1f77bcf86cd799439011",
+      "email": "patient@demo.com",
+      "patientInfo": {
+        "age": 18,
+        "gender": "male",
+        "symptoms": "Tooth Ache",
+        "medicalHistory": "Gums"
+      },
+      "images": [
+        {
+          "filename": "teeth-1757700250249-628796338.jpg",
+          "originalName": "ADYPU_and_Seamedu_logo.jpg",
+          "path": "C:\\Users\\Deven\\OneDrive\\Documents\\OralVerse\\backend\\uploads\\teeth-1757700250249-628796338.jpg",
+          "mimetype": "image/jpeg",
+          "size": 125077
+        }
+      ],
+      "status": "uploaded",
+      "submissionDate": "2025-09-12T18:04:10.600Z",
+      "createdAt": "2025-09-12T18:04:10.618Z",
+      "updatedAt": "2025-09-12T18:04:10.600Z"
+    },
+    {
+      "_id": "1757701652406",
+      "id": "1757701652405",
+      "patient": "507f1f77bcf86cd799439011",
+      "patientName": "Demo Patient",
+      "patientId": "507f1f77bcf86cd799439011",
+      "email": "patient@demo.com",
+      "patientInfo": {
+        "age": 0,
+        "gender": "female",
+        "symptoms": "00",
+        "medicalHistory": "00"
+      },
+      "images": [
+        {
+          "filename": "teeth-1757701652363-288481919.png",
+          "originalName": "Screenshot 2025-09-02 132412.png",
+          "path": "C:\\Users\\Deven\\OneDrive\\Documents\\OralVerse\\backend\\uploads\\teeth-1757701652363-288481919.png",
+          "mimetype": "image/png",
+          "size": 77202
+        }
+      ],
+      "status": "uploaded",
+      "submissionDate": "2025-09-12T18:27:32.405Z",
+      "createdAt": "2025-09-12T18:27:32.406Z",
+      "updatedAt": "2025-09-12T18:27:32.405Z"
+    }
+  ]
+}
